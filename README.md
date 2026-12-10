@@ -12,8 +12,6 @@
 
 <p align="center"><b>Lam Nguyen</b></p>
 
-Algorithms and data structures for contests live in the [competitive programming notebook](https://github.com/lamng3/competitive-programming-notebook). This notebook is for systems topics, where the point is to build a thing and measure&nbsp;it.
-
 ## 📦 What's inside
 
 | Area | Contents |
