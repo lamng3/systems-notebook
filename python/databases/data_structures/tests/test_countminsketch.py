@@ -1,7 +1,7 @@
 """Tests for python/databases/data_structures/CountMinSketch.py
 
 Run from anywhere:
-    cpunit countminsketch --py
+    sysunit countminsketch --py
 or from this folder:
     python3 -m unittest -v test_countminsketch
 

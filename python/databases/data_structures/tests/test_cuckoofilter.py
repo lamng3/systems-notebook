@@ -1,7 +1,7 @@
 """Tests for python/databases/data_structures/CuckooFilter.py
 
 Run from anywhere:
-    cpunit cuckoofilter --py
+    sysunit cuckoofilter --py
 or from this folder:
     python3 -m unittest -v test_cuckoofilter
 

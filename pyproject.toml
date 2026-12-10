@@ -1,0 +1,7 @@
+[project]
+name = "systems-notebook"
+version = "0.1.0"
+description = "Databases, parallel algorithms, operating systems, and vector search, to implement and play with."
+requires-python = ">=3.12,<3.14"
+# faiss-cpu 1.16 ships macOS wheels for macOS 15 only; 1.15.1 is the newest with macOS 14 wheels.
+dependencies = ["faiss-cpu==1.15.1", "numpy"]

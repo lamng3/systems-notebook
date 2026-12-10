@@ -1,0 +1,2 @@
+CompileFlags:
+  Add: [-DLOCAL, -std=c++20]

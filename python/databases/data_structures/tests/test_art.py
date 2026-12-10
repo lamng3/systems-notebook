@@ -1,7 +1,7 @@
-"""Tests for python/strings/trie/ART.py
+"""Tests for python/databases/data_structures/ART.py
 
 Run from anywhere:
-    cpunit art --py
+    sysunit art --py
 or from this folder:
     python3 -m unittest -v test_art
 

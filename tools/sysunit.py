@@ -2,12 +2,12 @@
 """Run a library unit test by name, from any directory.
 
 Usage:
-    cpunit bloomfilter          run every test named bloomfilter (C++ and Python)
-    cpunit bloomfilter --py     only the Python one
-    cpunit cuckoofilter --cpp   only the C++ one
-    cpunit --list               show every test that can be run
+    sysunit bloomfilter          run every test named bloomfilter (C++ and Python)
+    sysunit bloomfilter --py     only the Python one
+    sysunit cuckoofilter --cpp   only the C++ one
+    sysunit --list               show every test that can be run
 
-Finds <name>_test.cpp and test_<name>.py in any tests/ folder under notebook/, python/, or interviews/.
+Finds <name>_test.cpp and test_<name>.py in any tests/ folder under notebook/ or python/.
 """
 
 import os
@@ -16,7 +16,7 @@ import sys
 import tempfile
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SEARCH_DIRS = ["notebook", "python", "interviews"]
+SEARCH_DIRS = ["notebook", "python"]
 
 
 def find_tests():
@@ -67,7 +67,7 @@ def main():
         return 2
     chosen = [t for t in tests if t[0] == names[0] and (only is None or t[1] == only)]
     if not chosen:
-        print(f"No test named '{names[0]}'. Try: cpunit --list", file=sys.stderr)
+        print(f"No test named '{names[0]}'. Try: sysunit --list", file=sys.stderr)
         return 1
 
     ok = True

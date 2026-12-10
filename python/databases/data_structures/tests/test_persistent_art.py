@@ -1,7 +1,7 @@
-"""Tests for python/strings/trie/PersistentART.py
+"""Tests for python/databases/data_structures/PersistentART.py
 
 Run from anywhere:
-    cpunit persistent_art --py
+    sysunit persistent_art --py
 or from this folder:
     python3 -m unittest -v test_persistent_art
 

@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/third_party/parlaylib/include",
+                "${workspaceFolder}/tools",
+                "${env:HOME}/.local/include",
+                "/opt/homebrew/opt/libomp/include"
+            ],
+            "defines": [
+                "LOCAL"
+            ],
+            "compilerPath": "/usr/bin/clang++",
+            "cStandard": "c17",
+            "cppStandard": "c++20",
+            "intelliSenseMode": "macos-clang-arm64"
+        }
+    ],
+    "version": 4
+}

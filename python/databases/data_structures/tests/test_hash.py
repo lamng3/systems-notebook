@@ -1,7 +1,7 @@
 """Tests for python/databases/data_structures/utils/hash.py
 
 Run from anywhere:
-    cpunit hash
+    sysunit hash
 """
 import os
 import sys

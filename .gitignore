@@ -1,0 +1,15 @@
+# ParlayLib, fetched by cppar into third_party/
+third_party/
+
+# cppar's cached builds
+.cppar/
+
+# Python
+.venv/
+__pycache__/
+
+# Build outputs
+solution
+a.out
+*.o
+.DS_Store

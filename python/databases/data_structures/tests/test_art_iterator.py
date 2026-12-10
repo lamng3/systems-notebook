@@ -1,7 +1,7 @@
-"""Tests for python/strings/trie/ARTIterator.py
+"""Tests for python/databases/data_structures/ARTIterator.py
 
 Run from anywhere:
-    cpunit art_iterator --py
+    sysunit art_iterator --py
 or from this folder:
     python3 -m unittest -v test_art_iterator
 

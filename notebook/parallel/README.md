@@ -7,7 +7,8 @@ Parallel algorithms with [ParlayLib](https://github.com/cmuparlay/parlaylib), fo
 Add this to `~/.zshrc`, then run `source ~/.zshrc`:
 
 ```zsh
-cppar() { python3 "$CP_ROOT/tools/cppar.py" "$@"; }
+export SYS_ROOT="$HOME/path/to/systems-notebook"
+cppar() { python3 "$SYS_ROOT/tools/cppar.py" "$@"; }
 ```
 
 ## Write, check, time
@@ -43,7 +44,7 @@ Write the sequential version first, since it is the answer key, then the paralle
 
 ```sh
 cppar prime_sieve                     # a file without parbench::run just runs
-cpnew play parlay && cppar play.cpp   # a blank file with ParlayLib, to try things in
+cp "$SYS_ROOT/templates/parlay.cpp" play.cpp && cppar play.cpp   # a blank file with ParlayLib, to try things in
 ```
 
 The [ParlayLib reference](https://cmuparlay.github.io/parlaylib/) lists every function, and `third_party/parlaylib/examples/` has dozens of algorithms written with it.

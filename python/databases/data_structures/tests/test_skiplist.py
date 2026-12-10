@@ -1,7 +1,7 @@
 """Tests for python/databases/data_structures/Skiplist.py
 
 Run from anywhere:
-    cpunit skiplist --py
+    sysunit skiplist --py
 or from this folder:
     python3 -m unittest -v test_skiplist
 

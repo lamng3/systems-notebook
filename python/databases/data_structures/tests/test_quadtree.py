@@ -1,7 +1,7 @@
 """Tests for python/databases/data_structures/QuadTree.py
 
 Run from anywhere:
-    cpunit quadtree --py
+    sysunit quadtree --py
 or from this folder:
     python3 -m unittest -v test_quadtree
 
