@@ -1,0 +1,135 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='-40 -860 1057.82 1106' width='1057' height='1106'>
+<rect x='-40' y='-860' width='1057.82' height='1106' fill='white'/>
+<defs>
+<pattern id='hatch' width='7' height='7' patternUnits='userSpaceOnUse' patternTransform='rotate(35)'>
+  <rect width='7' height='7' fill='white'/>
+  <line x1='0' y1='0' x2='0' y2='7' stroke='#19b7d6' stroke-width='2'/>
+</pattern>
+<pattern id='hatchblue' width='7' height='7' patternUnits='userSpaceOnUse' patternTransform='rotate(35)'>
+  <rect width='7' height='7' fill='white'/>
+  <line x1='0' y1='0' x2='0' y2='7' stroke='#2b4cff' stroke-width='2'/>
+</pattern>
+</defs>
+<polygon points='0.000000,-540.000000 600.000000,-390.000000 930.000000,-600.000000 330.000000,-750.000000 ' fill='white' fill-opacity='0.02' stroke='#111' stroke-width='2.5'/>
+<text x='822.600000' y='-515.700000' font-family='Georgia, serif' font-style='italic' font-size='34' fill='#111' transform='rotate(14.036243 822.600000 -515.700000)'>layer 2</text>
+<line x1='706.576459' y1='-609.055885' x2='355.682070' y2='-681.252226' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='706.576459' y1='-609.055885' x2='272.913745' y2='-551.960693' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='706.576459' y1='-609.055885' x2='286.297334' y2='-515.225667' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='355.682070' y1='-681.252226' x2='272.913745' y2='-551.960693' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='355.682070' y1='-681.252226' x2='286.297334' y2='-515.225667' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='272.913745' y1='-551.960693' x2='286.297334' y2='-515.225667' stroke='#cad2da' stroke-width='1.8'/>
+<ellipse cx='709.576459' cy='-603.055885' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='706.576459' cy='-609.055885' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='358.682070' cy='-675.252226' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='355.682070' cy='-681.252226' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='275.913745' cy='-545.960693' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='272.913745' cy='-551.960693' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='289.297334' cy='-509.225667' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='286.297334' cy='-515.225667' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='654.573047' cy='-595.015193' rx='23.000000' ry='13.000000' fill='none' stroke='#2b4cff' stroke-width='2.5' stroke-dasharray='6 5'/>
+<polygon points='0.000000,-270.000000 600.000000,-120.000000 930.000000,-330.000000 330.000000,-480.000000 ' fill='white' fill-opacity='0.02' stroke='#111' stroke-width='2.5'/>
+<text x='822.600000' y='-245.700000' font-family='Georgia, serif' font-style='italic' font-size='34' fill='#111' transform='rotate(14.036243 822.600000 -245.700000)'>layer 1</text>
+<line x1='706.576459' y1='-339.055885' x2='654.573047' y2='-325.015193' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='706.576459' y1='-339.055885' x2='355.682070' y2='-411.252226' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='706.576459' y1='-339.055885' x2='272.913745' y2='-281.960693' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='654.573047' y1='-325.015193' x2='355.682070' y2='-411.252226' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='654.573047' y1='-325.015193' x2='286.297334' y2='-245.225667' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='355.682070' y1='-411.252226' x2='272.913745' y2='-281.960693' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='272.913745' y1='-281.960693' x2='286.297334' y2='-245.225667' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='286.297334' y1='-245.225667' x2='355.682070' y2='-411.252226' stroke='#cad2da' stroke-width='1.8'/>
+<ellipse cx='709.576459' cy='-333.055885' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='706.576459' cy='-339.055885' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='657.573047' cy='-319.015193' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='654.573047' cy='-325.015193' rx='23.000000' ry='13.000000' fill='#1b1bdc' stroke='#0a0a6e' stroke-width='2'/>
+<ellipse cx='358.682070' cy='-405.252226' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='355.682070' cy='-411.252226' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='275.913745' cy='-275.960693' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='272.913745' cy='-281.960693' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='289.297334' cy='-239.225667' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='286.297334' cy='-245.225667' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<polygon points='0.000000,0.000000 600.000000,150.000000 930.000000,-60.000000 330.000000,-210.000000 ' fill='white' fill-opacity='0.02' stroke='#111' stroke-width='2.5'/>
+<text x='822.600000' y='24.300000' font-family='Georgia, serif' font-style='italic' font-size='34' fill='#111' transform='rotate(14.036243 822.600000 24.300000)'>layer 0</text>
+<line x1='706.576459' y1='-69.055885' x2='654.573047' y2='-55.015193' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='706.576459' y1='-69.055885' x2='765.891049' y2='-53.628673' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='706.576459' y1='-69.055885' x2='685.801402' y2='-30.803926' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='706.576459' y1='-69.055885' x2='643.472128' y2='14.477796' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='706.576459' y1='-69.055885' x2='424.726152' y2='-139.051879' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='706.576459' y1='-69.055885' x2='400.754112' y2='-111.134734' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='765.891049' y1='-53.628673' x2='654.573047' y2='-55.015193' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='765.891049' y1='-53.628673' x2='685.801402' y2='-30.803926' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='765.891049' y1='-53.628673' x2='643.472128' y2='14.477796' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='765.891049' y1='-53.628673' x2='623.744055' y2='49.799238' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='765.891049' y1='-53.628673' x2='424.726152' y2='-139.051879' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='685.801402' y1='-30.803926' x2='654.573047' y2='-55.015193' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='685.801402' y1='-30.803926' x2='643.472128' y2='14.477796' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='685.801402' y1='-30.803926' x2='623.744055' y2='49.799238' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='685.801402' y1='-30.803926' x2='424.726152' y2='-139.051879' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='654.573047' y1='-55.015193' x2='643.472128' y2='14.477796' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='654.573047' y1='-55.015193' x2='424.726152' y2='-139.051879' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='654.573047' y1='-55.015193' x2='623.744055' y2='49.799238' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='400.754112' y1='-111.134734' x2='355.682070' y2='-141.252226' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='400.754112' y1='-111.134734' x2='424.726152' y2='-139.051879' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='400.754112' y1='-111.134734' x2='354.359937' y2='-21.353505' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='400.754112' y1='-111.134734' x2='272.913745' y2='-11.960693' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='400.754112' y1='-111.134734' x2='654.573047' y2='-55.015193' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='355.682070' y1='-141.252226' x2='424.726152' y2='-139.051879' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='355.682070' y1='-141.252226' x2='354.359937' y2='-21.353505' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='355.682070' y1='-141.252226' x2='272.913745' y2='-11.960693' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='355.682070' y1='-141.252226' x2='706.576459' y2='-69.055885' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='355.682070' y1='-141.252226' x2='654.573047' y2='-55.015193' stroke='#2b4cff' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='424.726152' y1='-139.051879' x2='354.359937' y2='-21.353505' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='272.913745' y1='-11.960693' x2='354.359937' y2='-21.353505' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='272.913745' y1='-11.960693' x2='286.297334' y2='24.774333' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='272.913745' y1='-11.960693' x2='350.918133' y2='11.412317' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='272.913745' y1='-11.960693' x2='541.186571' y2='41.145829' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='350.918133' y1='11.412317' x2='286.297334' y2='24.774333' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='350.918133' y1='11.412317' x2='354.359937' y2='-21.353505' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='350.918133' y1='11.412317' x2='541.186571' y2='41.145829' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='350.918133' y1='11.412317' x2='623.744055' y2='49.799238' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='350.918133' y1='11.412317' x2='643.472128' y2='14.477796' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='354.359937' y1='-21.353505' x2='286.297334' y2='24.774333' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='354.359937' y1='-21.353505' x2='541.186571' y2='41.145829' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='286.297334' y1='24.774333' x2='541.186571' y2='41.145829' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='286.297334' y1='24.774333' x2='623.744055' y2='49.799238' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='286.297334' y1='24.774333' x2='355.682070' y2='-141.252226' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='623.744055' y1='49.799238' x2='541.186571' y2='41.145829' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='623.744055' y1='49.799238' x2='643.472128' y2='14.477796' stroke='#cad2da' stroke-width='1.8'/>
+<line x1='643.472128' y1='14.477796' x2='541.186571' y2='41.145829' stroke='#cad2da' stroke-width='1.8'/>
+<ellipse cx='709.576459' cy='-63.055885' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='706.576459' cy='-69.055885' rx='23.000000' ry='13.000000' fill='#ffe11a' stroke='#111' stroke-width='2' stroke-dasharray='5 3'/>
+<ellipse cx='768.891049' cy='-47.628673' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='765.891049' cy='-53.628673' rx='23.000000' ry='13.000000' fill='#ffe11a' stroke='#111' stroke-width='2' stroke-dasharray='5 3'/>
+<ellipse cx='688.801402' cy='-24.803926' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='685.801402' cy='-30.803926' rx='23.000000' ry='13.000000' fill='#ffe11a' stroke='#111' stroke-width='2' stroke-dasharray='5 3'/>
+<ellipse cx='657.573047' cy='-49.015193' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='654.573047' cy='-55.015193' rx='23.000000' ry='13.000000' fill='#1b1bdc' stroke='#0a0a6e' stroke-width='2'/>
+<ellipse cx='403.754112' cy='-105.134734' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='400.754112' cy='-111.134734' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='358.682070' cy='-135.252226' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='355.682070' cy='-141.252226' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='427.726152' cy='-133.051879' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='424.726152' cy='-139.051879' rx='23.000000' ry='13.000000' fill='#ffe11a' stroke='#111' stroke-width='2' stroke-dasharray='5 3'/>
+<ellipse cx='275.913745' cy='-5.960693' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='272.913745' cy='-11.960693' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='353.918133' cy='17.412317' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='350.918133' cy='11.412317' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='357.359937' cy='-15.353505' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='354.359937' cy='-21.353505' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='289.297334' cy='30.774333' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='286.297334' cy='24.774333' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<ellipse cx='626.744055' cy='55.799238' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='623.744055' cy='49.799238' rx='23.000000' ry='13.000000' fill='#ffe11a' stroke='#111' stroke-width='2' stroke-dasharray='5 3'/>
+<ellipse cx='646.472128' cy='20.477796' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='643.472128' cy='14.477796' rx='23.000000' ry='13.000000' fill='#ffe11a' stroke='#111' stroke-width='2' stroke-dasharray='5 3'/>
+<ellipse cx='544.186571' cy='47.145829' rx='22.000000' ry='12.000000' fill='#000' fill-opacity='0.12'/>
+<ellipse cx='541.186571' cy='41.145829' rx='22.000000' ry='12.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<line x1='654.573047' y1='-595.015193' x2='654.573047' y2='-55.015193' stroke='#444' stroke-width='2' stroke-dasharray='2 6'/>
+<text x='10.000000' y='-820.000000' font-family='Georgia, serif' font-size='40' font-weight='bold' fill='#111'>insert a vector at layer 1</text>
+<text x='10.000000' y='-778.000000' font-family='Georgia, serif' font-size='22' fill='#444'>M = 3 &#183; up to 6 links at layer 0, 3 per layer above &#183; cosine distance on 2D embeddings</text>
+<ellipse cx='24.000000' cy='197.000000' rx='15.000000' ry='9.000000' fill='#1b1bdc' stroke='#111' stroke-width='2'/>
+<text x='50.000000' y='202.000000' font-family='Georgia, serif' font-size='20' fill='#222'>inserted vector</text>
+<ellipse cx='244.000000' cy='197.000000' rx='15.000000' ry='9.000000' fill='#ffe11a' stroke='#111' stroke-width='2' stroke-dasharray='5 3'/>
+<text x='270.000000' y='202.000000' font-family='Georgia, serif' font-size='20' fill='#222'>new neighbor at layer 0</text>
+<ellipse cx='524.000000' cy='197.000000' rx='15.000000' ry='9.000000' fill='url(#hatch)' stroke='#111' stroke-width='2'/>
+<text x='550.000000' y='202.000000' font-family='Georgia, serif' font-size='20' fill='#222'>existing vector</text>
+</svg>
